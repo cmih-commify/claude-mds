@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(tree:*)",
+      "Bash(xargs -I {} bash -c \"echo ''=== {} ==='' && head -30 {}\")",
+      "Bash(find:*)",
+      "Bash(grep:*)"
+    ]
+  }
+}

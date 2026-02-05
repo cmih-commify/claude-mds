@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(done)",
+      "Bash(powershell -ExecutionPolicy Bypass -File setup-symlinks.ps1:*)",
+      "Bash(claude mcp add:*)",
+      "Bash(npx @anthropic-ai/mcp-cli:*)",
+      "WebFetch(domain:esendex.atlassian.net)",
+      "mcp__atlassian__getAccessibleAtlassianResources",
+      "mcp__atlassian__getJiraIssue",
+      "mcp__figma-remote-mcp__get_design_context",
+      "mcp__figma-remote-mcp__get_screenshot",
+      "mcp__figma-remote-mcp__get_metadata",
+      "Bash(git pull:*)",
+      "Bash(find:*)",
+      "Bash(git stash:*)",
+      "Bash(git checkout:*)",
+      "Bash(git merge:*)",
+      "Bash(git fetch:*)",
+      "Bash(npm run lint:*)",
+      "Bash(npm test:*)"
+    ]
+  }
+}

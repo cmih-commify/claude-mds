@@ -1,0 +1,13 @@
+# CLAUDE.local.example
+# Copy to CLAUDE.local and customize. CLAUDE.local is gitignored and never committed.
+# Use for personal preferences only (response style, commit format, etc.).
+
+# Response style
+# - Prefer concise responses; avoid filler.
+# - Do not use emojis in commit messages or code comments.
+
+# Tooling (examples only)
+# - Default terminal: PowerShell (Windows) / bash (Unix).
+# - When suggesting commands, use paths that work for my environment.
+
+# Add your own lines below. Claude will read CLAUDE.local when present.
